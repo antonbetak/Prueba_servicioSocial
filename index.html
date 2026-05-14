@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inventario Fantasma | La Caja de Bienvenida</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="hero-copy">
+        <p class="eyebrow">Acciones por la Tierra A.C.</p>
+        <h1>Inventario Fantasma</h1>
+        <p>Una vista sencilla para revisar qué hay en la caja, qué falta confirmar y cuánto se pagaría a cada artesano si se vendiera todo.</p>
+      </div>
+      <div class="hero-actions">
+        <div class="export-panel">
+          <span>Exportar</span>
+          <strong>Archivos de entrega</strong>
+        </div>
+        <nav aria-label="Entregables">
+          <a href="./entrega/Inventario_Fantasma_AxT.xlsx">Abrir Excel</a>
+          <a href="./entrega/Reporte_Inventario_Fantasma_AxT.pdf">Abrir PDF</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="quick-guide" aria-label="Pasos principales">
+        <article>
+          <span>1</span>
+          <strong>Revisar alertas</strong>
+          <p>Primero aparecen los productos con precio faltante o pocas piezas.</p>
+        </article>
+        <article>
+          <span>2</span>
+          <strong>Completar precio</strong>
+          <p>Si se confirma el precio del rebozo, se escribe una sola vez.</p>
+        </article>
+        <article>
+          <span>3</span>
+          <strong>Ver pagos</strong>
+          <p>El total por artesano se actualiza para preparar el cierre.</p>
+        </article>
+      </section>
+
+      <section class="control-panel" aria-label="Panel de inventario">
+        <div class="summary">
+          <div class="metric-card">
+            <span class="metric-label">Valor confirmado</span>
+            <strong id="confirmedValue">$0</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Valor pendiente</span>
+            <strong id="pendingValue">$0</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Existencia registrada</span>
+            <strong id="registeredUnits">0</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Alertas activas</span>
+            <strong id="activeAlerts">0</strong>
+          </div>
+        </div>
+
+        <div class="tools" aria-label="Controles">
+          <label class="field price-field">
+            <span>Precio del rebozo</span>
+            <input id="rebozoPrice" type="number" min="0" step="10" value="0">
+            <small>Déjalo en 0 si todavía no se confirma.</small>
+          </label>
+          <label class="field">
+            <span>Mostrar</span>
+            <select id="categoryFilter">
+              <option value="Todos">Todos los productos</option>
+              <option value="Textiles">Textiles</option>
+              <option value="Licores">Licores</option>
+              <option value="Plantas">Plantas</option>
+            </select>
+          </label>
+          <button id="printButton" type="button" title="Imprimir o guardar como PDF">Imprimir tablero</button>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <aside class="alerts" aria-label="Alertas de control">
+          <h2>Control</h2>
+          <div id="alertsList"></div>
+        </aside>
+
+        <section class="inventory" aria-label="Inventario organizado">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">Inventario operativo</span>
+              <h2>Productos por artesano</h2>
+            </div>
+            <p>Cada tarjeta muestra cantidad, precio y total. Si un dato falta, aparece como pendiente para evitar errores.</p>
+          </div>
+          <div id="inventoryGrid" class="inventory-grid"></div>
+        </section>
+      </section>
+
+      <section class="payments" aria-label="Pagos estimados">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">Cierre de mes</span>
+            <h2>Pago estimado al vender todo</h2>
+          </div>
+          <p>El total de Hilos de Luna queda abierto hasta validar el precio de los rebozos.</p>
+        </div>
+        <div id="paymentsGrid" class="payments-grid"></div>
+      </section>
+
+      <section class="reflection" aria-label="Criterio administrativo">
+        <h2>Reflexión y perfil</h2>
+        <div class="reflection-grid">
+          <article>
+            <span>Orden digital</span>
+            <p>10/10: soy muy disciplinado con nombres, versiones y carpetas. Para mí, ordenar bien también es cuidar el tiempo del equipo y dejar procesos que otras personas puedan continuar.</p>
+          </article>
+          <article>
+            <span>Decisiones de precio</span>
+            <p>El administrador debe poner datos claros sobre la mesa: costos, tiempo, rotación, margen y canales de venta. La decisión debe cuidar el mercado sin invisibilizar el valor del trabajo artesanal.</p>
+          </article>
+          <article>
+            <span>Trabajo grupal</span>
+            <p>Ceder no es perder una idea. Es distinguir qué parte de la propuesta ayuda al objetivo común y qué parte puede ajustarse para que el equipo avance con más claridad.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

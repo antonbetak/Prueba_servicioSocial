@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "titulo": "La Caja de Bienvenida",
+    "subtitulo": "Reto del Inventario Fantasma",
+    "organización": "Acciones por la Tierra A.C.",
+    "fecha": "2026-05-14"
+  },
+  "items": [
+    {
+      "artesano": "Hilos de Luna",
+      "tipo": "Colectivo",
+      "categoria": "Textiles",
+      "producto": "Huipil",
+      "existenciaFisica": "3 piezas",
+      "cantidad": 3,
+      "unidad": "pieza",
+      "precioVenta": 600,
+      "precioOrigen": "Etiqueta visible",
+      "estado": "Completo",
+      "prioridad": "Normal"
+    },
+    {
+      "artesano": "Hilos de Luna",
+      "tipo": "Colectivo",
+      "categoria": "Textiles",
+      "producto": "Rebozo",
+      "existenciaFisica": "2 piezas",
+      "cantidad": 2,
+      "unidad": "pieza",
+      "precioVenta": null,
+      "precioOrigen": "Sin etiqueta",
+      "estado": "Pendiente",
+      "prioridad": "Alta"
+    },
+    {
+      "artesano": "Esencia del Valle",
+      "tipo": "Productor",
+      "categoria": "Licores",
+      "producto": "Licor de hierbas 750ml",
+      "existenciaFisica": "5 botellas",
+      "cantidad": 5,
+      "unidad": "pieza",
+      "precioVenta": 250,
+      "precioOrigen": "Etiqueta visible",
+      "estado": "Completo",
+      "prioridad": "Normal"
+    },
+    {
+      "artesano": "Raíces Vivas",
+      "tipo": "Vivero",
+      "categoria": "Plantas",
+      "producto": "Tierra preparada",
+      "existenciaFisica": "5 bolsas / 10kg",
+      "cantidad": 10,
+      "unidad": "kg",
+      "precioVenta": 30,
+      "precioOrigen": "Derivado de $300 / 10kg",
+      "estado": "Completo",
+      "prioridad": "Normal"
+    }
+  ],
+  "reflexion": {
+    "ordenDigital": "Me pondría un 10/10. Soy muy disciplinado con el orden digital porque lo veo como una parte real del trabajo, no como un detalle estético. Un archivo bien nombrado permite que otra persona encuentre información, revise avances o continúe un proceso sin perder tiempo ni depender de explicaciones largas. En mi computadora suelo ordenar por fecha, proyecto y etapa; por ejemplo: 2026-05_ServicioSocial_AxT/01_Datos, 02_Analisis, 03_Entregables y 04_Respaldos. Para archivos uso nombres como inventario_caja_bienvenida_v01.xlsx, reporte_AxT_2026-05-14.pdf o dashboard_inventario_v02.html. También uso versiones para no mezclar borradores con entregables finales. Cuando trabajo con información administrativa, me gusta que el sistema de archivos refleje el proceso: datos originales, análisis, entregables y respaldos. Eso reduce errores y hace más fácil rendir cuentas.",
+    "rolAdministrador": "Creo que el administrador y la asociación no deben imponer una respuesta automática, sino construir una decisión informada con el artesano. Si un producto requiere mucho trabajo y se cobra muy poco, el primer paso es hacer visible lo que normalmente queda oculto: tiempo de elaboración, materiales, comisiones, rotación, margen real y precio que el mercado está dispuesto a pagar. Con esa información se pueden explorar alternativas antes de simplemente subir el precio: mejorar la narrativa del producto, venderlo en otro canal, armar paquetes, ajustar presentaciones, revisar comisiones o definir precios por temporada. Para mí, la asociación cumple un papel de acompañamiento: cuidar que el producto sí pueda venderse, pero sin normalizar que el trabajo artesanal se pague por debajo de su valor. El administrador puede ayudar a que la conversación no se base solo en intuición, sino en evidencia clara y comprensible para todas las partes.",
+    "negociacion": "En un proyecto grupal propuse una estructura muy completa para una presentación, con más secciones de las que el equipo podía preparar bien en el tiempo disponible. Al principio defendí mi idea porque sentía que era más sólida, pero después entendí que el objetivo no era mostrar todo, sino comunicar con claridad. Propuse quedarnos con tres mensajes centrales y convertí mi esquema en una versión más breve. La negociación la manejé separando el fondo de la forma: conservamos la intención de mi propuesta, pero cedí en la extensión y el formato. Eso ayudó a que todos pudieran aportar, bajó la tensión y el resultado final fue más claro. Aprendí que ceder no significa desentenderse, sino adaptar la idea para que el equipo realmente pueda ejecutarla bien."
+  },
+  "complemento": {
+    "dashboard": "Además del Excel y el PDF solicitados, preparé un tablero web estático como propuesta complementaria. La intención no es sustituir el formato pedido, sino mostrar cómo la misma información puede convertirse en una herramienta más intuitiva para detectar alertas, probar el precio pendiente del rebozo y estimar pagos por artesano en tiempo real."
+  }
+}

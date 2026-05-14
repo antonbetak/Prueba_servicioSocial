@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Reporte Inventario Fantasma</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #18221f; margin: 42px; }
+    h1 { font-size: 34px; margin: 0 0 4px; }
+    h2 { font-size: 18px; margin-top: 26px; border-bottom: 1px solid #dfe7df; padding-bottom: 6px; }
+    p { line-height: 1.45; }
+    .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 22px 0; }
+    .kpi { border: 1px solid #dfe7df; padding: 12px; background: #f8fbf7; }
+    .kpi span { display: block; color: #62706a; font-size: 11px; text-transform: uppercase; font-weight: 700; }
+    .kpi strong { display: block; font-size: 24px; margin-top: 6px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 12px; }
+    th, td { border: 1px solid #dfe7df; padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #e7f1e8; }
+    .warn { color: #ad3f56; font-weight: 700; }
+    .small { color: #62706a; font-size: 12px; }
+    .answer { margin: 12px 0 0; }
+    .answer strong { color: #2f6b4f; }
+    .note { border-left: 4px solid #2f6b4f; background: #f4faf5; padding: 10px 12px; }
+  </style>
+</head>
+<body>
+  <p class="small">Acciones por la Tierra A.C. | Selección de Servicio Social</p>
+  <h1>La Caja de Bienvenida</h1>
+  <p>Propuesta de organización para resolver el Inventario Fantasma con control de datos incompletos, existencias y pagos estimados.</p>
+
+  <section class="kpis">
+    <div class="kpi"><span>Valor confirmado</span><strong>$3,350 MXN</strong></div>
+    <div class="kpi"><span>Productos registrados</span><strong>4</strong></div>
+    <div class="kpi"><span>Alertas</span><strong>1 precio pendiente</strong></div>
+  </section>
+
+  <h2>Inventario base</h2>
+  <table>
+    <thead><tr><th>Artesano/Productor</th><th>Tipo</th><th>Categoría</th><th>Producto</th><th>Existencia física</th><th>Cantidad de venta</th><th>Unidad de venta</th><th>Precio de venta</th><th>Total estimado</th><th>Origen del precio</th><th>Estado</th></tr></thead>
+    <tbody>
+      <tr><td class="">Hilos de Luna</td><td class="">Colectivo</td><td class="">Textiles</td><td class="">Huipil</td><td class="">3 piezas</td><td class="">3</td><td class="">pieza</td><td class="">600</td><td class="">1800</td><td class="">Etiqueta visible</td><td class="">Completo</td></tr><tr><td class="">Hilos de Luna</td><td class="">Colectivo</td><td class="">Textiles</td><td class="">Rebozo</td><td class="">2 piezas</td><td class="">2</td><td class="">pieza</td><td class="warn">Pendiente</td><td class="warn">Pendiente</td><td class="">Sin etiqueta</td><td class="warn">Pendiente</td></tr><tr><td class="">Esencia del Valle</td><td class="">Productor</td><td class="">Licores</td><td class="">Licor de hierbas 750ml</td><td class="">5 botellas</td><td class="">5</td><td class="">pieza</td><td class="">250</td><td class="">1250</td><td class="">Etiqueta visible</td><td class="">Completo</td></tr><tr><td class="">Raíces Vivas</td><td class="">Vivero</td><td class="">Plantas</td><td class="">Tierra preparada</td><td class="">5 bolsas / 10kg</td><td class="">10</td><td class="">kg</td><td class="">30</td><td class="">300</td><td class="">Derivado de $300 / 10kg</td><td class="">Completo</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Criterio de cierre</h2>
+  <p>El pago confirmado si se vendiera todo es de $3,350 MXN. El total final de Hilos de Luna queda abierto hasta validar el precio de los 2 rebozos sin etiqueta. Para evitar errores, el formato separa datos confirmados de datos pendientes.</p>
+
+  <h2>Cómo responde a los puntos solicitados</h2>
+  <p><strong>1. Organización por artesano:</strong> el inventario separa productos por colectivo, productor o vivero, indicando categoría, existencia física, unidad de venta, precio y estado.</p>
+  <p><strong>2. Control de inventario:</strong> se marcan productos con datos pendientes y productos con pocas piezas, como los rebozos, para decidir si se valida precio, se repone o se da seguimiento.</p>
+  <p><strong>3. Pago por artesano:</strong> se calcula el total confirmado por cada artesano si se vendiera todo. Cuando falta un precio, el total queda abierto para no mezclar estimaciones con datos confirmados.</p>
+
+  <h2>Complemento web</h2>
+  <p class="note">Además del Excel y el PDF solicitados, preparé un tablero web estático como propuesta complementaria. La intención no es sustituir el formato pedido, sino mostrar cómo la misma información puede convertirse en una herramienta más intuitiva para detectar alertas, probar el precio pendiente del rebozo y estimar pagos por artesano en tiempo real.</p>
+
+  <h2>Preguntas de reflexión</h2>
+  <p class="answer"><strong>1. Orden digital.</strong> Me pondría un 10/10. Soy muy disciplinado con el orden digital porque lo veo como una parte real del trabajo, no como un detalle estético. Un archivo bien nombrado permite que otra persona encuentre información, revise avances o continúe un proceso sin perder tiempo ni depender de explicaciones largas. En mi computadora suelo ordenar por fecha, proyecto y etapa; por ejemplo: 2026-05_ServicioSocial_AxT/01_Datos, 02_Analisis, 03_Entregables y 04_Respaldos. Para archivos uso nombres como inventario_caja_bienvenida_v01.xlsx, reporte_AxT_2026-05-14.pdf o dashboard_inventario_v02.html. También uso versiones para no mezclar borradores con entregables finales. Cuando trabajo con información administrativa, me gusta que el sistema de archivos refleje el proceso: datos originales, análisis, entregables y respaldos. Eso reduce errores y hace más fácil rendir cuentas.</p>
+  <p class="answer"><strong>2. Precio justo.</strong> Creo que el administrador y la asociación no deben imponer una respuesta automática, sino construir una decisión informada con el artesano. Si un producto requiere mucho trabajo y se cobra muy poco, el primer paso es hacer visible lo que normalmente queda oculto: tiempo de elaboración, materiales, comisiones, rotación, margen real y precio que el mercado está dispuesto a pagar. Con esa información se pueden explorar alternativas antes de simplemente subir el precio: mejorar la narrativa del producto, venderlo en otro canal, armar paquetes, ajustar presentaciones, revisar comisiones o definir precios por temporada. Para mí, la asociación cumple un papel de acompañamiento: cuidar que el producto sí pueda venderse, pero sin normalizar que el trabajo artesanal se pague por debajo de su valor. El administrador puede ayudar a que la conversación no se base solo en intuición, sino en evidencia clara y comprensible para todas las partes.</p>
+  <p class="answer"><strong>3. Negociación.</strong> En un proyecto grupal propuse una estructura muy completa para una presentación, con más secciones de las que el equipo podía preparar bien en el tiempo disponible. Al principio defendí mi idea porque sentía que era más sólida, pero después entendí que el objetivo no era mostrar todo, sino comunicar con claridad. Propuse quedarnos con tres mensajes centrales y convertí mi esquema en una versión más breve. La negociación la manejé separando el fondo de la forma: conservamos la intención de mi propuesta, pero cedí en la extensión y el formato. Eso ayudó a que todos pudieran aportar, bajó la tensión y el resultado final fue más claro. Aprendí que ceder no significa desentenderse, sino adaptar la idea para que el equipo realmente pueda ejecutarla bien.</p>
+</body>
+</html>
